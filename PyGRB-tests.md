@@ -5,11 +5,12 @@ Recent development of this executable has been made to eventually migrate from t
 NOTE: A performance comparison has been made between both engines. For a fixed template bank size and varying short slides see the plot in this repo's [readme]().
 
 # Useful definitions
-During the following investigation, two different timing quantities will show up `user_time` and `wall-clock time`. Both contain different information about a code's execution time which is particularly useful when working with jobs executing in more than one processor or thread
 
-`user time`: It is the actual time a machine spends computing stuff.
+Throughout this page, two timing measurements will be repeatedly employed: `user_time` and `wall-clock time`. Both contain insightful information about on an algorithm's implementation in two different ways: machine agnostic one and machine dependent.
 
-`wall-clock time`: Its it the time elapsed in the real world clock.
+`user time`(machine agnostic): It is the actual time a machine spends computing stuff. This is supposed to be the same on any machine if testing the same code.
+
+`wall-clock time`(mahine dependent): Its it the time elapsed in the real world clock. This will change depending on the computing power available at execution time.
 
 This quantities will most of the time be different, and one can expect two potential outcomes when measuring both on the same piece of code:
 
