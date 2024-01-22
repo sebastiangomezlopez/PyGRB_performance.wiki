@@ -28,8 +28,8 @@ STATUS: We think this is related to the usage of `strain.from_cli_multi_ifos`.
 
 Playing with `Block_duration` and `segment-length` is key for performance tweaking since we want to avoid the following two extremal cases:
 
-    * Segments of similar size of `Block_duration`; e.g. `Block_duration`=5632s and two 2000+s segments. Making segments so long would make matched filtering jobs more expensive and would not take advantage of pycbc's multithreading capabilities.
-    * Too many segments. This can create a huge bottleneck when combined with large templatebanks and shortslides.
+* Segments of similar size of `Block_duration`; e.g. `Block_duration`=5632s and two 2000+s segments. Making segments so long would make matched filtering jobs more expensive and would not take advantage of pycbc's multithreading capabilities.
+* Too many segments. This can create a huge bottleneck when combined with large templatebanks and shortslides.
 
 NOTE: Still to discuss how big the segment should be taken. As of the beginning of 2024, we have only considered 256s. However increasing this number will allow us to do more short slides. The all-sky all-time search is using 512s, shall we consider using such value instead? even 1024s?. This would increase the amount of background triggers.
 
