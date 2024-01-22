@@ -38,12 +38,12 @@ The following page is structured as follows:
 * The analysis window is defined by `gps_end_time`-`gps_start_time`. Using `lalapps_coh_PTF_inspiral` nomenclature, this parameter would be called `Block_duration`
 * The segment size `segment-length`. This controls how many disjoint data segments the analyzable window is divided into; this is done to take advantage of multithreading when doing the matched filtering. For example a typical choice is `Block_duration`=5632s and `segment-length`=256s which yields 22 segments.
 
-Playing with `Block_duration` and `segment-length` is key for performance tweaking since we want to avoid the following two extremal cases:
+    Playing with `Block_duration` and `segment-length` is key for performance tweaking since we want to avoid the following two extremal cases:
 
-* Segments of similar size of `Block_duration`; e.g. `Block_duration`=5632s and two 2000+s segments. Making segments so long would make matched filtering jobs more expensive and would not take advantage of pycbc's multithreading capabilities.
-* Too many segments. This can create a huge bottleneck when combined with large templatebanks and shortslides.
+    * Segments of similar size of `Block_duration`; e.g. `Block_duration`=5632s and two 2000+s segments. Making segments so long would make matched filtering jobs more expensive and would not take advantage of pycbc's multithreading capabilities.
+    * Too many segments. This can create a huge bottleneck when combined with large templatebanks and shortslides.
 
-NOTE: Still to discuss how big the segment should be taken. As of the beginning of 2024, we have only considered 256s. However increasing this number will allow us to do more short slides. The all-sky all-time search is using 512s, shall we consider using such value instead? even 1024s?. This would increase the amount of background triggers.
+    NOTE: Still to discuss how big the segment should be taken. As of the beginning of 2024, we have only considered 256s. However increasing this number will allow us to do more short slides. The all-sky all-time search is using 512s, shall we consider using such value instead? even 1024s?. This would increase the amount of background triggers.
 
 3. The chi-squared tests seem to overtake(in terms of computational costs) all other matched filtering operations when testing realistic scenarios, i.e. 5000+s .gwf files, 256s segments, template banks with 100 templates, HLV detector network, presence of an astrophysical signal(around. GW170817). See profiling map made with gprof2dot.
 
