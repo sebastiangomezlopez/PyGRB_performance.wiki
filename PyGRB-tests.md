@@ -18,6 +18,7 @@ This quantities will most of the time be different, and one can expect two poten
 ## Findings on `pycbc_multi_inspiral`
 
 1. The size of the .gwf files impacts performance since data loading and preprocessing(resampling, highpassing,...) takes longer, the bigger the file is.
+
 NOTE: Currently we are investigating why the preprocessing is taking minutes with 5000+ .gwf files. It should take seconds as in the case of `pycbc_inspiral`. 
 STATUS: We think this is related to the usage of `strain.from_cli_multi_ifos`.
 
@@ -29,5 +30,12 @@ Playing with `Block_duration` and `segment-length` is key for performance tweaki
 
     * Segments of similar size of `Block_duration`; e.g. `Block_duration`=5632s and two 2000+s segments. Making segments so long would make matched filtering jobs more expensive and would not take advantage of pycbc's multithreading capabilities.
     * Too many segments. This can create a huge bottleneck when combined with large templatebanks and shortslides.
+
+NOTE: Still to discuss how big the segment should be taken. As of the beginning of 2024, we have only considered 256s. However increasing this number will allow us to do more short slides. The all-sky all-time search is using 512s, shall we consider using such value instead? even 1024s?. This would increase the amount of background triggers.
+
+3. The chi-squared tests seem to overtake(in terms of computational costs) all other matched filtering operations when testing realistic scenarios, i.e. 5000+s .gwf files, 256s segments, template banks with 100 templates, HLV detector network, presence of an astrophysical signal(around. GW170817). See profiling map made with gprof2dot.
+
+4. Even though optimizing the short slide calls was initially considered, Their effects of the proposed optimizations were only observed with small `Block_duration` values. See [issue](https://github.com/gwastro/pycbc/issues/4434) for details on a test done using a 4000+s .gwf file, a 2 detector network(HL), and a small `Block_duration`= 400s
+
 
 ## `pycbc_multi_inspiral` vs `lalapps_coh_PTF_inspiral`
