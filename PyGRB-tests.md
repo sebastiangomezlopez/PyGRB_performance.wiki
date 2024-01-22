@@ -27,7 +27,7 @@ STATUS: We think this is related to the usage of `strain.from_cli_multi_ifos`.
 
 Playing with `Block_duration` and `segment-length` is key for performance tweaking since we want to avoid the following two extremal cases:
 
-* Segments of similar size of `Block_duration`; e.g. `Block_duration`=5632s and two 2000+s segments. This making segments so long would make matched filtering jobs more expensive and would not take advantage of pycbc's multithreading capabilities.
-* Too many segments. 
+    * Segments of similar size of `Block_duration`; e.g. `Block_duration`=5632s and two 2000+s segments. Making segments so long would make matched filtering jobs more expensive and would not take advantage of pycbc's multithreading capabilities.
+    * Too many segments. This can create a huge bottleneck when combined with large templatebanks and shortslides.
 
 ## `pycbc_multi_inspiral` vs `lalapps_coh_PTF_inspiral`
