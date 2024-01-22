@@ -17,6 +17,17 @@ This quantities will most of the time be different, and one can expect two poten
 
 ## Findings on `pycbc_multi_inspiral`
 
-1. 
+1. The size of the .gwf files impacts performance since data loading and preprocessing(resampling, highpassing,...) takes longer, the bigger the file is.
+NOTE: Currently we are investigating why the preprocessing is taking minutes with 5000+ .gwf files. It should take seconds as in the case of `pycbc_inspiral`. 
+STATUS: We think this is related to the usage of `strain.from_cli_multi_ifos`.
+
+2. There are two key parameters that can further impact the computational costs:
+* The analysis window is defined by `gps_end_time`-`gps_start_time`. Using `lalapps_coh_PTF_inspiral` nomenclature, this parameter would be called `Block_duration`
+* The segment size `segment-length`. This controls how many disjoint data segments the analyzable window is divided into; this is done to take advantage of multithreading when doing the matched filtering. For example a typical choice is `Block_duration`=5632s and `segment-length`=256s which yields 22 segments.
+
+Playing with `Block_duration` and `segment-length` is key for performance tweaking since we want to avoid the following two extremal cases:
+
+* Segments of similar size of `Block_duration`; e.g. `Block_duration`=5632s and two 2000+s segments. This making segments so long would make matched filtering jobs more expensive and would not take advantage of pycbc's multithreading capabilities.
+* Too many segments. 
 
 ## `pycbc_multi_inspiral` vs `lalapps_coh_PTF_inspiral`
