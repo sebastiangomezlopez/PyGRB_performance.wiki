@@ -4,10 +4,6 @@ Recent development of this executable has been made to eventually migrate from t
 
 NOTE: A performance comparison has been made between both engines. For a fixed template bank size and varying short slides see the plot in this repo's [readme]().
 
-The following page is structured as follows:
-* Summary of recent findings of the `pycbc_multi_inspiral` performance investigations
-* Detailed log of different tests and profiling done on the latest version of `pycbc_multi_inspiral` living in pycbc's [master](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_multi_inspiral) branch.
-
 # Useful definitions
 During the following investigation, two different timing quantities will show up `user_time` and `wall-clock time`. Both contain different information about a code's execution time which is particularly useful when working with jobs executing in more than one processor or thread
 
@@ -20,6 +16,12 @@ This quantities will most of the time be different, and one can expect two poten
 1. `user time` < `Wall-clock time` -> This usually happens with simple scripts or single-threaded applications. 
 
 2. `user time` > `Wall-clock time` -> This shows up when a code optimally distributes tasks among several machines, processors or threads. For instance: A highly paralellized code that has 7 cores available running for 1 week, will actually have an actual execution time, i.e. the `user time` of 7 weeks.
+
+
+The following page is structured as follows:
+* Summary of recent findings of the `pycbc_multi_inspiral` performance investigations
+* Detailed log of different tests and profiling done on the latest version of `pycbc_multi_inspiral` living in pycbc's [master](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_multi_inspiral) branch.
+
 
 # Performance measuremets
 
