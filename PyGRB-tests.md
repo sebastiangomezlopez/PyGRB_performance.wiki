@@ -13,8 +13,10 @@ This quantities will most of the time be different, and one can expect two poten
 
 1. `user time` < `Wall-clock time` -> This usually happens with simple scripts or single-threaded applications. 
 
-2. `user time` > `Wall-clock time` -> This shows up when a code optimally distributes tasks among several machines, processors or threads. For instance: A highly paralellized code that has 7 cores available will take 1 week of execution. However the actual execution time, i.e. the `user time` is 7 weeks.
+2. `user time` > `Wall-clock time` -> This shows up when a code optimally distributes tasks among several machines, processors or threads. For instance: A highly paralellized code that has 7 cores available running for 1 week, will actually have an actual execution time, i.e. the `user time` of 7 weeks.
 
-## Findings on `pycbc_multi_inspiral` and its comparison to `lalapps_coh_PTF_inspiral`
+## Findings on `pycbc_multi_inspiral`
 
 1. 
+
+## `pycbc_multi_inspiral` vs `lalapps_coh_PTF_inspiral`
