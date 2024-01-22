@@ -30,8 +30,8 @@ The following page is structured as follows:
 
 1. The size of the .gwf files impacts performance since data loading and preprocessing(resampling, highpassing,...) takes longer, the bigger the file is.
 
-  NOTE: Currently we are investigating why the preprocessing is taking minutes with 5000+ .gwf files. It should take seconds as in the case of `pycbc_inspiral`. 
-STATUS: We think this is related to the usage of `strain.from_cli_multi_ifos`.
+    NOTE: Currently we are investigating why the preprocessing is taking minutes with 5000+ .gwf files. It should take seconds as in the case of `pycbc_inspiral`. 
+    STATUS: We think this is related to the usage of `strain.from_cli_multi_ifos`.
 
 2. There are two key parameters that can further impact the computational costs:
 * The analysis window is defined by `gps_end_time`-`gps_start_time`. Using `lalapps_coh_PTF_inspiral` nomenclature, this parameter would be called `Block_duration`
