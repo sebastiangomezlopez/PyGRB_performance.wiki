@@ -43,7 +43,6 @@ NOTE: Still to discuss how big the segment should be taken. As of the beginning 
 
 3. The chi-squared tests seem to overtake(in terms of computational costs) all other matched filtering operations when testing realistic scenarios, i.e. 5000+s .gwf files, 256s segments, template banks with 100 templates, HLV detector network, presence of an astrophysical signal(around. GW170817). See profiling map made with gprof2dot.
 
-4. Even though optimizing the short slide calls was initially considered, Their effects of the proposed optimizations were only observed with small `Block_duration` values. See [issue](https://github.com/gwastro/pycbc/issues/4434) for details on a test done using a 4000+s .gwf file, a 2 detector network(HL), and a small `Block_duration`= 400s
+4. Even though optimizing the short slide calls was initially considered, The effects of the proposed optimizations were only observed with small `Block_duration` values. See [issue](https://github.com/gwastro/pycbc/issues/4434) for details on a test done using a 4000+s .gwf file, a 2 detector network(HL), and a small `Block_duration`= 400s
 
 
-## `pycbc_multi_inspiral` vs `lalapps_coh_PTF_inspiral`
