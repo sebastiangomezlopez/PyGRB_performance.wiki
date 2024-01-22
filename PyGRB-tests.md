@@ -2,7 +2,7 @@ The following page is structured as follows:
 * Summary of recent findings during the PyGRB performance investigations
 * Detailed log of different tests and profiling done on the latest version of `pycbc_multi_inspiral` living in pycbc's [master](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_multi_inspiral) branch.
 
-## Performance measuremets
+## Definitions
 During the following investigation, two different timing quantities will show up `user_time` and `wall-clock time`. Both contain different information about a code's execution time which is particularly useful when working with jobs executing in more than one processor or thread
 
 `user time`: It is the actual time a machine spends computing stuff.
@@ -15,7 +15,7 @@ This quantities will most of the time be different, and one can expect two poten
 
 2. `user time` > `Wall-clock time` -> This shows up when a code optimally distributes tasks among several machines, processors or threads. For instance: A highly paralellized code that has 7 cores available running for 1 week, will actually have an actual execution time, i.e. the `user time` of 7 weeks.
 
-## Findings on `pycbc_multi_inspiral`
+## Performance measuremets: Findings on `pycbc_multi_inspiral`
 
 1. The size of the .gwf files impacts performance since data loading and preprocessing(resampling, highpassing,...) takes longer, the bigger the file is.
 
