@@ -54,7 +54,9 @@ The following page is structured as follows:
 
 * The impact of short-slides 
 
-    Initial scripts were written to run the [example]() with the same 4096s .gwf files in a loop. This currently can be done with the [oneT_slides.sh]() script. Given the example's configuration, specially the `Block_duration`= 400s, and a template bank with only one template, we could avoid being masked by chi-squared tests and preprocessing of large amounts of data. 
+    Initial scripts were written to run the [example]() with the same 4096s .gwf files in a loop. The following plot can be currently reproduced with the [oneT_slides.sh]() scripts. Given the example's configuration, specially the `Block_duration`= 400s, and a template bank with only one template, we could avoid being masked by chi-squared tests and preprocessing of large amounts of data. 
+
+INSERT PLOT HERE
 
     NOTE: We did this as a first simple&cheap approach even though it is not realistic at all. Typical searches use `Block_duration`s that cover almost the entire frame files, and template banks have many more templates.
 
@@ -66,7 +68,11 @@ The following page is structured as follows:
 
 * Extension to larger .gwf files
 
-We started using some non-publicly available 5000+s .gwf files to see if we could match Dorrington's PhD thesis results with a template bank with a 100 templates. We extended his analysis, which timed the code doing no short-slides. 
+    In order to crosscheck Dorrington's PhD thesis(he timed `lalapps_coh_PTF_inspiral` with 129 templates and no short-slides) and extend his results, we started running the scripts with the following changes:
+
+        * some non-publicly available 5000+s .gwf files 
+        * Switched to a template bank with a 100 templates. 
+        * Measured the timing up to 192 short-slides. 
 
 - We confirmed that when doing no short-slides and increasing the template bank size to 100 `lalapps_coh_PTF_inspiral` takes around one hour to finish the GW170817 example. Moreover we saw the impacts of using up to 192 short slides.
 
