@@ -62,25 +62,32 @@ The following page is structured as follows:
 
     In this regime(low `Block_duration` and few templates) we observed two things:
 
-        - `lalapps_coh_PTF_inspiral` looked much faster, doing the analysis everytime in less than 100s.
+    - `lalapps_coh_PTF_inspiral` looked much faster, doing the analysis everytime in less than 100s.
     
-        -  We identified a bottleneck in `pycbc_multi_inspiral`'s [gprof2dot map](). Were we could see the code doing thousands of calls to compute the time delay from earth center.
+    -  We identified a bottleneck in `pycbc_multi_inspiral`'s [gprof2dot map](). Were we could see the code doing thousands of calls to compute the time delay from earth center.
 
 * Extension to larger .gwf files
 
     In order to crosscheck Dorrington's PhD thesis(he timed `lalapps_coh_PTF_inspiral` with 129 templates and no short-slides) and extend his results, we started running the scripts with the following changes:
 
-        * some non-publicly available 5000+s .gwf files 
+        * Replaced the 4096s GWOSC files with non-publicly available 5000+s .gwf files 
         * Switched to a template bank with a 100 templates. 
         * Measured the timing up to 192 short-slides. 
+    
+    INSERT PLOT HERE
 
-- We confirmed that when doing no short-slides and increasing the template bank size to 100 `lalapps_coh_PTF_inspiral` takes around one hour to finish the GW170817 example. Moreover we saw the impacts of using up to 192 short slides.
+    - We confirmed that when doing no short-slides and increasing the template bank size to 100 `lalapps_coh_PTF_inspiral` takes around one hour to finish the GW170817 example. Moreover we saw the impacts of using up to 192 short slides.
 
-- In such scenario (100 templates and several short-slides) `pycbc_multi_inspiral` could finish the analysis everytime in around 1h, while `lalapps_coh_PTF_inspiral` took up to 40 hours in the most expensive case (100 templates and 192 slides).
+    - In such scenario (100 templates and several short-slides) `pycbc_multi_inspiral` could finish the analysis everytime in around 1h, while `lalapps_coh_PTF_inspiral` took up to 40 hours in the most expensive case (100 templates and 192 slides).
 
-NOTE: `pycbc_multi_inspiral` is much faster at doing chi-squared tests and looping over the template bank.
+    NOTE: `pycbc_multi_inspiral` is much faster at doing chi-squared tests and looping over the template bank.
 
 * 2-dimensional tests acounting for different template bank sizes and short slides
+
+    Given the fact that both, templates and short-slides, impact the analysis time, the script `NT_var_slides.sh` was written to loop over several combinations of templates and short slides.
+
+    TECHNICAL NOTE: `Block_duration` in this extended analysis had to be reduced to 512s and the analyzable window was still divided in 256s segments.
+
 
 * To do: rerun all tests in absence of Astrophysical signals to avoid chi-squared tests to overcome the matched filtering operations.
 
