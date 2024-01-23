@@ -90,6 +90,6 @@ The following page is structured as follows:
 
     INSERT PLOT HERE
 
-* ## To do: rerun all tests in absence of Astrophysical signals to avoid chi-squared tests to overcome the matched filtering operations.
+* ## To do: rerun all tests in absence of Astrophysical signals.
 
 
