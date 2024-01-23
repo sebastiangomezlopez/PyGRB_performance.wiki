@@ -26,7 +26,7 @@ The following page is structured as follows:
 
 # Performance measuremets
 
-## Findings on `pycbc_multi_inspiral`
+## Summary: `pycbc_multi_inspiral` performance findings
 
 1. The size of the .gwf files impacts performance since data loading and preprocessing(resampling, highpassing,...) takes longer, the bigger the file is.
 
