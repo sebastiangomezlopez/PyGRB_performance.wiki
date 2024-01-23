@@ -50,7 +50,7 @@ The following page is structured as follows:
 4. Even though optimizing the short slide calls was initially considered, The effects of the proposed optimizations were only observed with small `Block_duration` values. See [issue](https://github.com/gwastro/pycbc/issues/4434) for details on a test done using a 4000+s .gwf file, a 2 detector network(HL), and a small `Block_duration`= 400s
 
 
-## LOG
+# LOG
 
 * ## The impact of short-slides 
 
