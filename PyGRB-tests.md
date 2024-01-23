@@ -82,7 +82,7 @@ The following page is structured as follows:
 
     NOTE: `pycbc_multi_inspiral` is much faster at doing chi-squared tests and looping over the template bank.
 
-* 2-dimensional tests acounting for different template bank sizes and short slides
+* ## 2-dimensional tests acounting for different template bank sizes and short slides
 
     Given the fact that both, templates and short-slides, impact the analysis time, the script `NT_var_slides.sh` was written to loop over several combinations of templates and short slides.
 
