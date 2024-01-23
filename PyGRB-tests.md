@@ -52,7 +52,7 @@ The following page is structured as follows:
 
 ## LOG
 
-* The impact of short-slides 
+* ## The impact of short-slides 
 
     Initial scripts were written to run the [example]() with the same 4096s .gwf files in a loop. The following plot can be currently reproduced with the [oneT_slides.sh]() scripts. Given the example's configuration, specially the `Block_duration`= 400s, and a template bank with only one template, we could avoid being masked by chi-squared tests and preprocessing of large amounts of data. 
 
@@ -89,6 +89,6 @@ The following page is structured as follows:
     TECHNICAL NOTE: `Block_duration` in this extended analysis had to be reduced to 512s and the analyzable window was still divided in 256s segments.
 
 
-* To do: rerun all tests in absence of Astrophysical signals to avoid chi-squared tests to overcome the matched filtering operations.
+* ## To do: rerun all tests in absence of Astrophysical signals to avoid chi-squared tests to overcome the matched filtering operations.
 
 
