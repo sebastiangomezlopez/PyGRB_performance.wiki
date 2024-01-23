@@ -62,9 +62,9 @@ The following page is structured as follows:
 
     In this regime(low `Block_duration` and few templates) we observed two things:
 
-    - `lalapps_coh_PTF_inspiral` looked much faster, doing the analysis everytime in less than 100s.
+        - `lalapps_coh_PTF_inspiral` looked much faster, doing the analysis everytime in less than 100s.
     
-    -  We identified a bottleneck in `pycbc_multi_inspiral`'s [gprof2dot map](). Were we could see the code doing thousands of calls to compute the time delay from earth center.
+        -  We identified a bottleneck in `pycbc_multi_inspiral`'s [gprof2dot map](). Were we could see the code doing thousands of calls to compute the time delay from earth center.
 
 * Extension to larger .gwf files
 
