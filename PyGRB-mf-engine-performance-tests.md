@@ -1,4 +1,4 @@
-Welcome to the PyGRB_performance wiki!
+Welcome to the PyGRB matched filtering engine performance wiki!
 
 `pycbc_multi_inspiral`(see [source code]()) is a new matched filtering engine under development. It is designed to search for Gravitational wave signals coincident with Astrophysical signals detected by electromagnetic facilities like Gamma-ray bursts(GRBs) and Fast Radio Bursts(FRBs). 
 
