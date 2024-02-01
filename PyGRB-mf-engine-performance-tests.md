@@ -23,10 +23,13 @@ This quantities will most of the time be different, and one can expect two poten
 
 The following page is structured as follows:
 * Summary of recent findings of the `pycbc_multi_inspiral` performance investigations
-* Detailed log of different tests and profiling done on the latest version of `pycbc_multi_inspiral` living in pycbc's [master](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_multi_inspiral) branch.
+* Detailed log of different tests and profiling done on the latest version of [pycbc_multi_inspiral](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_multi_inspiral) branch.
+* The following image serves as An order of magnitude comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` for a realistic setup
+
+![](results/mi_vs_coh.png)
 
 
-# Performance measuremets
+# Performance measurements
 
 ## Summary: `pycbc_multi_inspiral` performance findings
 
