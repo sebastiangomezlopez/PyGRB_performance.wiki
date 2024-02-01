@@ -4,7 +4,7 @@ Welcome to the PyGRB matched filtering engine performance wiki!
 
 Recent development of this executable has been made to eventually migrate from the former engine `lalapps_coh_PTF_inspiral`(see [source code](https://lscsoft.docs.ligo.org/lalsuite/lalapps/coh___p_t_f__inspiral_8c.html)) to a more modern one, fully compatible with the pycbc framework and drop abandonware dependencies like PyLAL. Such tool would take advantage of pycbc's optimal fast fourier transform implementation, chi-squared tests and waveform injections. 
 
-NOTE: A performance comparison has been made between both engines. For a fixed template bank size and varying short slides see the plot in this repo's [readme]().
+NOTE: A performance comparison has been made between both engines. For a fixed template bank size and varying short slides see the plot in this repo's [readme](https://github.com/sebastiangomezlopez/PyGRB_performance/tree/timing).
 
 # Useful definitions
 
