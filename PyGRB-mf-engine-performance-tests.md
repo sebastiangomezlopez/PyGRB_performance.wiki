@@ -24,9 +24,6 @@ This quantities will most of the time be different, and one can expect two poten
 The following page is structured as follows:
 * Summary of recent findings of the `pycbc_multi_inspiral` performance investigations
 * Detailed log of different tests and profiling done on the latest version of [pycbc_multi_inspiral](https://github.com/gwastro/pycbc/blob/master/bin/pycbc_multi_inspiral) branch.
-* The following image serves as An order of magnitude comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` for a realistic setup
-
-![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
 
 
 # Performance measurements
@@ -58,6 +55,9 @@ The following page is structured as follows:
 # LOG
 
 * ## The impact of short-slides 
+    The following image serves as An order of magnitude comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` for a realistic setup
+
+    ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
 
     Initial scripts were written to run the [example]() with the same 4096s .gwf files in a loop. The following plot can be currently reproduced with the [oneT_slides.sh]() scripts. Given the example's configuration, specially the `Block_duration`= 400s, and a template bank with only one template, we could avoid being masked by chi-squared tests and preprocessing of large amounts of data. 
 
