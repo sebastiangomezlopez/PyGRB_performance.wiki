@@ -1,8 +1,8 @@
 Welcome to the PyGRB matched filtering engine performance wiki!
 
-`pycbc_multi_inspiral`(see [source code]()) is a new matched filtering engine under development. It is designed to search for Gravitational wave signals coincident with Astrophysical signals detected by electromagnetic facilities like Gamma-ray bursts(GRBs) and Fast Radio Bursts(FRBs). 
+`pycbc_multi_inspiral`(see [source code](https://github.com/gwastro/pycbc)) is a new matched filtering engine under development. It is designed to search for Gravitational wave signals coincident with Astrophysical signals detected by electromagnetic facilities like Gamma-ray bursts(GRBs) and Fast Radio Bursts(FRBs). 
 
-Recent development of this executable has been made to eventually migrate from the former engine `lalapps_coh_PTF_inspiral`(see [source code]()) to a more modern one fully compatible with the pycbc framework and drop abandonware dependencies like PyLAL. Such tool would take advantage of pycbc's optimal fast fourier transform implementation, chi-squared tests and waveform injections. 
+Recent development of this executable has been made to eventually migrate from the former engine `lalapps_coh_PTF_inspiral`(see [source code](https://lscsoft.docs.ligo.org/lalsuite/lalapps/coh___p_t_f__inspiral_8c.html)) to a more modern one, fully compatible with the pycbc framework and drop abandonware dependencies like PyLAL. Such tool would take advantage of pycbc's optimal fast fourier transform implementation, chi-squared tests and waveform injections. 
 
 NOTE: A performance comparison has been made between both engines. For a fixed template bank size and varying short slides see the plot in this repo's [readme]().
 
