@@ -81,11 +81,6 @@ The following page is structured as follows:
   
         The following, is a quick/cheap run plot draws a comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` when analyzing a short window of data inside the frame files, i.e. 400s out of 4096s. Each point in all curves fixes the parameters mentioned above while varying the amount of short slides up to 190 slides. Notice how:
 
-        1. We can see `pycbc_multi_inspiral` outperforming `lalapps_coh_PTF_inspiral`, specially in the `short-slides>30` region(see right panel).
-
-        1. There's no clear timing trend for multi_inspiral, and it even looks independent of the short slides (see left panel).
-        NOTE: This single-template run allows us to avoid the chi_squared tests (and preprocessing of a long window of data) masking the matched filtering operations.
-
         ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
       </details>
 
