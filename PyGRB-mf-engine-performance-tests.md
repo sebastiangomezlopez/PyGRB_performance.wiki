@@ -59,15 +59,15 @@ The following page is structured as follows:
     
     * (Realistic) - HLV network, around GW170817(GPS_time=), `Block_duration`= 5632s, segment_length=256s.
 
-    <details>
-      <summary>Hola</summary>
+      <details>
+        <summary>Click here to see the plot</summary>
   
-      Your content goes here.
+        Your content goes here.
 
-      It can include *Markdown* formatted text, lists, images, etc.
+        It can include *Markdown* formatted text, lists, images, etc.
 
-      ![Your Image Alt Text](url/to/your/image.jpg)
-    </details>
+        ![Your Image Alt Text](url/to/your/image.jpg)
+      </details>
 
 
 
