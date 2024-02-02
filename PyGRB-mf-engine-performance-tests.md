@@ -55,7 +55,7 @@ The following page is structured as follows:
 # LOG
 
 * ## The impact of short-slides 
-    To test this we run around GW170817(GPS_time=):
+    To test this we run around GW170817(GPS_time=) using the [oneT_varslides.sh](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/timing/oneT_varslides/multi_insp/oneT_slides.sh) script:
     
     * (Realistic) - templates=100, HLV network, `Block_duration`= 5632s, segment_length=256s, frame_file_size=5648s.
 
