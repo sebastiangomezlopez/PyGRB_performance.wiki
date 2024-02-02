@@ -57,7 +57,7 @@ The following page is structured as follows:
 * ## The impact of short-slides 
     To test this we run around GW170817(GPS_time=):
     
-    * (Realistic) - HLV network, `Block_duration`= 5632s, segment_length=256s.
+    * (Realistic) - templates=100, HLV network, `Block_duration`= 5632s, segment_length=256s, frame_file_size=5648s.
 
       <details>
         <summary>Click here to see the plot</summary>
@@ -74,15 +74,21 @@ The following page is structured as follows:
 
 
 
-    * (Quick) - HLV network, around GW170817(GPS_time=), `Block_duration`= 400s, segment_length=256s.
+    * (Quick) - templates=1, HLV network, around GW170817(GPS_time=), `Block_duration`= 400s, segment_length=256s, frame_file_size=4096s.
 
+            <details>
+        <summary>Click here to see the plot</summary>
+  
+        The following, is a quick/cheap run plot draws a comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` when analyzing a short window of data inside the frame files, i.e. 400s out of 4096s. Each point in all curves fixes the parameters mentioned above while varying the amount of short slides up to 190 slides. Notice how:
 
-    The following image serves as an "order of magnitude comparison" between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` for a realistic setup
+        1. We can see `pycbc_multi_inspiral` outperforming `lalapps_coh_PTF_inspiral`, specially in the `short-slides>30` region(see right panel).
 
+        1. There's no clear timing trend for multi_inspiral, and it even looks independent of the short slides (see left panel).
+        NOTE: This single-template run allows us to avoid the chi_squared tests (and preprocessing of a long window of data) masking the matched filtering operations.
 
-    Initial scripts were written to run the [example]() with the same 4096s .gwf files in a loop. The following plot can be currently reproduced with the [oneT_slides.sh]() scripts. Given the example's configuration, specially the `Block_duration`= 400s, and a template bank with only one template, we could avoid being masked by chi-squared tests and preprocessing of large amounts of data. 
+        ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
+      </details>
 
-    INSERT PLOT HERE
 
     NOTE: We did this as a first simple&cheap approach even though it is not realistic at all. Typical searches use `Block_duration`s that cover almost the entire frame files, and template banks have many more templates.
 
