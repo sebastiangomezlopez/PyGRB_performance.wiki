@@ -66,7 +66,7 @@ The following page is structured as follows:
 
         It can include *Markdown* formatted text, lists, images, etc.
 
-        ![Your Image Alt Text](url/to/your/image.jpg)
+        ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
       </details>
 
 
@@ -76,7 +76,6 @@ The following page is structured as follows:
 
     The following image serves as an "order of magnitude comparison" between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` for a realistic setup
 
-    ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
 
     Initial scripts were written to run the [example]() with the same 4096s .gwf files in a loop. The following plot can be currently reproduced with the [oneT_slides.sh]() scripts. Given the example's configuration, specially the `Block_duration`= 400s, and a template bank with only one template, we could avoid being masked by chi-squared tests and preprocessing of large amounts of data. 
 
