@@ -84,6 +84,16 @@ The following page is structured as follows:
         ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
       </details>
 
+     We identified a bottleneck in `pycbc_multi_inspiral`'s [gprof2dot map](). Were we could see the code doing thousands of calls to compute the time delay from earth center.
+
+      <details>
+        <summary>Click here to see a comparison of the current version of `pycbc_multi_inspiral` and an experimental version living in Francesco Pannarale's [fork](https://github.com/pannarale/pycbc/blob/time_delay_optimization/bin/pycbc_multi_inspiral). See issue [#4434](https://github.com/gwastro/pycbc/issues/4434) </summary>
+  
+        The following, is a quick/cheap run plot draws a comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` when analyzing a short window of data inside the frame files, i.e. 400s out of 4096s. Each point in all curves fixes the parameters mentioned above while varying the amount of short slides up to 190 slides. Notice how:
+
+        ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
+      </details>
+
 
     NOTE: We did this as a first simple&cheap approach even though it is not realistic at all. Typical searches use `Block_duration`s that cover almost the entire frame files, and template banks have many more templates.
 
