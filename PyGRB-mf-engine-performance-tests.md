@@ -62,9 +62,7 @@ The following page is structured as follows:
       <details>
         <summary>Click here to see the plot</summary>
   
-        This plot draws a comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` when analyzing a long window of data, i.e. 5632s out of 5648s.
-
-        It can include *Markdown* formatted text, lists, images, etc.
+        The following plot draws a comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` when analyzing a long window of data, i.e. 5632s out of 5648s.
 
         ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
       </details>
