@@ -84,7 +84,7 @@ The following page is structured as follows:
         ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
       </details>
 
-     We identified a bottleneck in `pycbc_multi_inspiral`'s [gprof2dot map](). Were we could see the code doing thousands of calls to compute the time delay from earth center.
+    We identified a bottleneck in `pycbc_multi_inspiral`'s [gprof2dot map](). Were we could see the code doing thousands of calls to compute the time delay from earth center.
 
       <details>
         <summary>Click here to see a comparison of the current version of `pycbc_multi_inspiral` and an experimental version living in Francesco Pannarale's [fork](https://github.com/pannarale/pycbc/blob/time_delay_optimization/bin/pycbc_multi_inspiral). See issue [#4434](https://github.com/gwastro/pycbc/issues/4434) </summary>
