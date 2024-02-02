@@ -1,14 +1,3 @@
-<details>
-  <summary>Hola</summary>
-  
-  Your content goes here.
-
-  It can include *Markdown* formatted text, lists, images, etc.
-
-  ![Your Image Alt Text](url/to/your/image.jpg)
-</details>
-
-
 Welcome to the PyGRB matched filtering engine performance wiki!
 
 `pycbc_multi_inspiral`(see [source code](https://github.com/gwastro/pycbc)) is a new matched filtering engine under development. It is designed to search for Gravitational wave signals coincident with Astrophysical signals detected by electromagnetic facilities like Gamma-ray bursts(GRBs) and Fast Radio Bursts(FRBs). 
@@ -66,7 +55,26 @@ The following page is structured as follows:
 # LOG
 
 * ## The impact of short-slides 
-    The following image serves as An order of magnitude comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` for a realistic setup
+    To test this we run:
+    
+    * (Realistic) - HLV network, around GW170817(GPS_time=), `Block_duration`= 5632s, segment_length=256s.
+
+    <details>
+      <summary>Hola</summary>
+  
+      Your content goes here.
+
+      It can include *Markdown* formatted text, lists, images, etc.
+
+      ![Your Image Alt Text](url/to/your/image.jpg)
+    </details>
+
+
+
+    * (Quick) - HLV network, around GW170817(GPS_time=), `Block_duration`= 400s, segment_length=256s.
+
+
+    The following image serves as an "order of magnitude comparison" between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` for a realistic setup
 
     ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
 
