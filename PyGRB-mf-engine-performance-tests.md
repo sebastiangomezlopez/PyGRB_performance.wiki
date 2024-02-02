@@ -76,7 +76,7 @@ The following page is structured as follows:
 
     * (Quick) - templates=1, HLV network, around GW170817(GPS_time=), `Block_duration`= 400s, segment_length=256s, frame_file_size=4096s.
 
-            <details>
+      <details>
         <summary>Click here to see the plot</summary>
   
         The following, is a quick/cheap run plot draws a comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` when analyzing a short window of data inside the frame files, i.e. 400s out of 4096s. Each point in all curves fixes the parameters mentioned above while varying the amount of short slides up to 190 slides. Notice how:
