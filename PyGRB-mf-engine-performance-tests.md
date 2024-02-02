@@ -88,20 +88,12 @@ The following page is structured as follows:
 
       <details>
         <summary>Click here to see it compared to the one living in gwastro/master </summary>
-  
-        The following, is a quick/cheap run plot draws a comparison between `pycbc_multi_inspiral` and `lalapps_coh_PTF_inspiral` when analyzing a short window of data inside the frame files, i.e. 400s out of 4096s. Each point in all curves fixes the parameters mentioned above while varying the amount of short slides up to 190 slides. Notice how:
 
         ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
       </details>
 
 
     NOTE: We did this as a first simple&cheap approach even though it is not realistic at all. Typical searches use `Block_duration`s that cover almost the entire frame files, and template banks have many more templates.
-
-    In this regime(low `Block_duration` and few templates) we observed two things:
-
-    - `lalapps_coh_PTF_inspiral` looked much faster, doing the analysis everytime in less than 100s.
-    
-    -  We identified a bottleneck in `pycbc_multi_inspiral`'s [gprof2dot map](). Were we could see the code doing thousands of calls to compute the time delay from earth center.
 
 * ## Extension to larger .gwf files and template banks
 
