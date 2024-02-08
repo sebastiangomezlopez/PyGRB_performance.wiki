@@ -99,12 +99,16 @@ The following page is structured as follows:
 
    <details>
      <summary>Click here to see the 2D timing plot and errors</summary>
+
      ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_2Dtiming.png)
+
    </details>
 
    <details>
      <summary>Click here to see the a trend found in the data</summary>
+
      ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/miT_timing_trend.png?raw=true)
+
    </details>
 
     INSERT PLOT HERE
