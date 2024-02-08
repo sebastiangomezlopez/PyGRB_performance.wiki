@@ -109,8 +109,6 @@ The following page is structured as follows:
      ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/miT_timing_trend.png)
    </details>
 
-    INSERT PLOT HERE
-
 * ## To do: rerun all tests in absence of Astrophysical signals.
 
 
