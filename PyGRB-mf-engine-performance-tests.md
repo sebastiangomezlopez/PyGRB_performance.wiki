@@ -84,13 +84,12 @@ The following page is structured as follows:
         ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
       </details>
 
-      We identified a bottleneck in `pycbc_multi_inspiral`'s [gprof2dot map](). Were we could see the code doing thousands of calls to compute the time delay from earth center. Francesco Pannarale's [fork](https://github.com/pannarale/pycbc/blob/time_delay_optimization/bin/pycbc_multi_inspiral) contains a version of `pycbc_multi_inspiral` addressing such problem. See issue [#4434]
+      We identified a bottleneck in `pycbc_multi_inspiral`'s gprof2dot map. Were we could see the code doing thousands of calls to compute the time delay from earth center. Francesco Pannarale's [fork](https://github.com/pannarale/pycbc/blob/time_delay_optimization/bin/pycbc_multi_inspiral) contains a version of `pycbc_multi_inspiral` addressing such problem. See issue [#4434]
 
       <details>
-        <summary>Click here to see it compared to the one living in gwastro/master </summary>
-
-        ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_vs_coh.png)
+        <summary>Click here to see the `gprof2dot` profiling map</summary>
       </details>
+
 
 * ## 2-dimensional tests acounting for different template bank sizes and short slides
 
