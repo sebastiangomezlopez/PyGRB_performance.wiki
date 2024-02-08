@@ -93,9 +93,20 @@ The following page is structured as follows:
 
 * ## 2-dimensional tests acounting for different template bank sizes and short slides
 
-    Given the fact that both, templates and short-slides, impact the analysis time, the script `NT_var_slides.sh` was written to loop over several combinations of templates and short slides.
+    We identified the number of templates and short-slides to impact significantly the analysis time. The following plots show the timing measurements only for `pycbc_multi_inspiral`. This is currently computed using [NT_var_slides.sh](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/timing/NT_varslides/multi_insp/NT_slides.sh), which essentially implements a simple nested loop to evaluate different combinations of templates and short-slides.
 
-    TECHNICAL NOTE: `Block_duration` in this extended analysis had to be reduced to 512s and the analyzable window was still divided in 256s segments. As it is mentioned above(and it can be read from the plot right above) keeping `Block_duration`=5632s would make the following plot unnecessarily expensive to compute. We are only interested in exploring the timing trends, therefore doing several runs in the long `Block_duration` regime is not required.
+   TECHNICAL NOTE: `Block_duration` in this extended analysis had to be reduced to 512s and the analyzable window was still divided in 256s segments. As it is mentioned above(and it can be read from the plot right above) keeping `Block_duration`=5632s would make the following plot unnecessarily expensive to compute. We are only interested in exploring the timing trends, therefore doing several runs in the long `Block_duration` regime is not required.
+
+      <details>
+        <summary>Click here to see the 2D timing plot and errors</summary>
+        ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_2Dtiming.png)
+      </details>
+
+
+      <details>
+        <summary>Click here to see the a trend found in the data</summary>
+        ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/miT_timing_trend.png)
+      </details>
 
     INSERT PLOT HERE
 
