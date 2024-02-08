@@ -97,16 +97,15 @@ The following page is structured as follows:
 
    TECHNICAL NOTE: `Block_duration` in this extended analysis had to be reduced to 512s and the analyzable window was still divided in 256s segments. As it is mentioned above(and it can be read from the plot right above) keeping `Block_duration`=5632s would make the following plot unnecessarily expensive to compute. We are only interested in exploring the timing trends, therefore doing several runs in the long `Block_duration` regime is not required.
 
-      <details>
-        <summary>Click here to see the 2D timing plot and errors</summary>
-        ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_2Dtiming.png)
-      </details>
+   <details>
+     <summary>Click here to see the 2D timing plot and errors</summary>
+     ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/mi_2Dtiming.png)
+   </details>
 
-
-      <details>
-        <summary>Click here to see the a trend found in the data</summary>
-        ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/miT_timing_trend.png)
-      </details>
+   <details>
+     <summary>Click here to see the a trend found in the data</summary>
+     ![](https://github.com/sebastiangomezlopez/PyGRB_performance/blob/timing/results/miT_timing_trend.png)
+   </details>
 
     INSERT PLOT HERE
 
